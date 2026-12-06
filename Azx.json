@@ -106,15 +106,6 @@
       }
     },
     {
-      "key": "荐片",
-      "name": "荐片 | 在线",
-      "type": 3,
-      "api": "csp_Jianpian",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": "./json/jianpian.json"
-    },
-    {
       "key": "Ikanbot",
       "name": "爱看 | 广告",
       "type": 3,
